@@ -1,0 +1,6 @@
+{
+  "name": "MomoReel",
+  "description": "Upload your favorite photos and automatically create a heartwarming short video of a little girl swiping through your memories by hand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
